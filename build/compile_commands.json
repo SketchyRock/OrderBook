@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/rock/Documents/code/projects/OrderBook/build",
+  "command": "/usr/bin/c++  -I/Users/rock/Documents/code/projects/OrderBook/include -std=gnu++17 -arch arm64 -Wall -Wextra -o CMakeFiles/orderbook.dir/src/main.cpp.o -c /Users/rock/Documents/code/projects/OrderBook/src/main.cpp",
+  "file": "/Users/rock/Documents/code/projects/OrderBook/src/main.cpp",
+  "output": "CMakeFiles/orderbook.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/rock/Documents/code/projects/OrderBook/build",
+  "command": "/usr/bin/c++  -I/Users/rock/Documents/code/projects/OrderBook/include -std=gnu++17 -arch arm64 -Wall -Wextra -o CMakeFiles/orderbook.dir/src/Order.cpp.o -c /Users/rock/Documents/code/projects/OrderBook/src/Order.cpp",
+  "file": "/Users/rock/Documents/code/projects/OrderBook/src/Order.cpp",
+  "output": "CMakeFiles/orderbook.dir/src/Order.cpp.o"
+}
+]
