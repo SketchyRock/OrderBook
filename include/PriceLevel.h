@@ -1,19 +1,19 @@
 #pragma once
 
 #include <deque>
-class Order;
+#include "Order.h"
 
 class PriceLevel{
 public:
-    PriceLevel (double price) : price_(price) {}
+    PriceLevel (double price);
 
     double price() const;
     int size()const;
     std::deque<Order> orders() const;
 
     void set_size(int size);
-    void add_order(Order order);
-    void remove_order(int id);
+    void push_order(Order order);
+    void pop_order();
 
 private:
     double price_;
